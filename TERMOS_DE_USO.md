@@ -1,6 +1,6 @@
 # Termos de Uso e Licença — Capturador NF-e
 
-**Versão:** 1.0 — **Última atualização:** 04/11/2026
+**Versão:** 1.1 — **Última atualização:** 16/11/2026
 
 Estes Termos regem o uso do **Capturador NF-e** ("Aplicativo"), fornecido por:
 
@@ -170,7 +170,7 @@ Usuário.**
 ## 7. Suporte
 
 7.1. O suporte é feito por e-mail, em suportecapturadornfe@gmail.com, com resposta em
-até **5 (cinco) dias**. A Central de ajuda do Aplicativo traz guias para os casos mais
+até **1 (um) dia útil**. A Central de ajuda do Aplicativo traz guias para os casos mais
 comuns.
 
 7.2. O suporte cobre instalação, ativação, transferência e uso do Aplicativo. Não
